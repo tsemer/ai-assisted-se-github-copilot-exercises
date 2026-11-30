@@ -1,0 +1,19 @@
+.gradle
+build/
+libs/
+target/
+store.db
+.env
+.env.local
+.env.*.local
+
+# Local and participant-generated files
+CLAUDE.local.md
+.claude/
+docs/orientation.md
+session2-*.diff
+session3-*.diff
+training-private.txt
+docs/security-audit.md
+.mcp.json
+headless/out/
