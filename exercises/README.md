@@ -1,6 +1,6 @@
 # Shared BookStore exercises
 
-These eight exercise sheets are the single source of truth for all four
+These eight exercise sheets are the single source of truth for all five
 languages. They use the TypeScript examples as a base. Use the paths and
 commands for your chosen language below; the tasks and outcomes are the same.
 
@@ -39,6 +39,26 @@ Commands marked `bash` use Git Bash on Windows. In PowerShell, use
 ## Language reference
 
 All source paths below are relative to the chosen backend folder.
+
+### C#
+
+- Backend folder: `bookstore-cs/`
+- Search method: `Search` in `src/Store/BookStore.cs`
+- Store tests: `tests/BookStoreTests.cs`
+- Routes: `src/Program.cs`
+- Handler tests: `tests/HandlerTests.cs`
+
+Start the backend:
+
+```bash
+dotnet run --project src
+```
+
+Run the book store tests:
+
+```bash
+dotnet test tests --filter FullyQualifiedName~BookStoreTests
+```
 
 ### TypeScript
 

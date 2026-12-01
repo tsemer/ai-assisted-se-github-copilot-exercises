@@ -43,6 +43,8 @@ def git(*args: str) -> str:
 
 
 def test_permission(project: Path) -> tuple[str, str]:
+    if (project / "src" / "Bookstore.csproj").is_file():
+        return "dotnet test tests", "shell(dotnet test)"
     if (project / "go.mod").is_file():
         return "go test ./...", "shell(go test)"
     if (project / "build.gradle.kts").is_file():

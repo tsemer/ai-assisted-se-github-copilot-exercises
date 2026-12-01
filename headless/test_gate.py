@@ -13,6 +13,7 @@ from headless import gate
 class TestGateWorkspace(unittest.TestCase):
     def test_detects_language_from_selected_backend(self) -> None:
         cases = [
+            ("bookstore-cs", "src/Bookstore.csproj", "dotnet test tests", "shell(dotnet test)"),
             ("bookstore-go", "go.mod", "go test ./...", "shell(go test)"),
             ("bookstore-kt", "build.gradle.kts", "./gradlew test", "shell(./gradlew)"),
             ("bookstore-ts", "bun.lock", "bun test", "shell(bun test)"),
@@ -23,6 +24,7 @@ class TestGateWorkspace(unittest.TestCase):
             for name, manifest, command, permission in cases:
                 project = root / name
                 project.mkdir()
+                (project / manifest).parent.mkdir(parents=True, exist_ok=True)
                 (project / manifest).touch()
                 if name == "bookstore-py":
                     (project / "bookstore").mkdir()

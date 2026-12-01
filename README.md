@@ -1,15 +1,15 @@
 # BookStore exercises
 
-The GitHub Copilot Advanced Programme uses one BookStore API in four
+The GitHub Copilot Advanced Programme uses one BookStore API in five
 languages, with deliberate bugs in each port. One set of
-[eight shared exercises](exercises/README.md) covers all four languages.
+[eight shared exercises](exercises/README.md) covers all five languages.
 The sheets use VS Code with the agent harness set to **Copilot**, not **Local**.
 
 ## Participants
 
-Clone this repository to get all four language versions. Choose Go, Kotlin,
+Clone this repository to get all five language versions. Choose C#, Go, Kotlin,
 Python, or TypeScript, then open the matching project folder in VS Code:
-`bookstore-go/`, `bookstore-kt/`, `bookstore-py/`, or `bookstore-ts/`.
+`bookstore-cs/`, `bookstore-go/`, `bookstore-kt/`, `bookstore-py/`, or `bookstore-ts/`.
 Open that folder itself, not the repository root. The exercise sheets call
 this folder `bookstore`.
 

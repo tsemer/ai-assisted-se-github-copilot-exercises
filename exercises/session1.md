@@ -62,7 +62,7 @@ In task 1 Copilot only read code. Now Copilot edits a file and runs a command, s
 
    Then open your language's book store source. Write whether the query
    uses `LEFT JOIN` or `INNER JOIN` (or plain `JOIN`). The old code keeps
-   a book even when its author row is missing. In the TypeScript, Python,
+   a book even when its author row is missing. In the C#, TypeScript, Python,
    and Kotlin implementations, the author is null; in Go, it is
    zero-valued. An inner join drops that book. Write whether the existing
    tests check this case.

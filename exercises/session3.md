@@ -20,6 +20,7 @@ Use the handler patterns and test kit for your language:
 
 | Language | Handler patterns (`applyTo`) | Test kit |
 | --- | --- | --- |
+| C# | `src/Handler/**/*.cs, tests/**/*.cs` | `tests/TestKit.cs` |
 | TypeScript | `src/handler/**/*.ts, tests/handler/**/*.ts` | `tests/testkit.ts` |
 | Go | `internal/handler/**/*.go` | `internal/handler/testkit_test.go` |
 | Python | `bookstore/handler/**/*.py, tests/handler/**/*.py` | `tests/testkit.py` |

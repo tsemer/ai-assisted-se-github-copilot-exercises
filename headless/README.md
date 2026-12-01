@@ -1,7 +1,7 @@
 # Copilot CLI review gate
 
 Run `uv run --script ../headless/gate.py` from your chosen backend folder
-(`bookstore-ts`, `bookstore-go`, `bookstore-py`, or `bookstore-kt`), not the
+(`bookstore-cs`, `bookstore-ts`, `bookstore-go`, `bookstore-py`, or `bookstore-kt`), not the
 repository root. The gate selects the test command from that folder and
 runs Copilot CLI there. It sends the latest repository commit diff and
 the repository-root `headless/team-rules.md` to Copilot CLI. Use training

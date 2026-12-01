@@ -51,6 +51,7 @@ You learn to guide a coding agent with a clear request, a plan, and a test.
    | Language | Command from the backend folder |
    | --- | --- |
    | TypeScript | `bun test tests/handler/review.test.ts -t "CreateReview validation"` |
+   | C# | `dotnet test tests --filter FullyQualifiedName~CreateReviewValidation` |
    | Go | `go test ./internal/handler -run TestCreateReviewValidation -v` |
    | Python | `uv run --no-project python -m unittest tests.handler.test_review.TestReviewHandler.test_create_review_validation -v` |
    | Kotlin | `./gradlew test --tests "*ReviewHandlerTest.createReviewValidation*"` |
